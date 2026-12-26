@@ -1,0 +1,145 @@
+/* ==========================================================================
+   AMSteam Car & Moto Stock — Classic Editor Shortcode Generator Modal
+   ========================================================================== */
+
+.wp-media-buttons .button.amsteam-open-shortcode-modal {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	vertical-align: top;
+}
+
+.wp-media-buttons .button.amsteam-open-shortcode-modal .amsteam-sc-btn-icon {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	line-height: 1;
+	margin: 0;
+	color: #3858e9;
+}
+
+.amsteam-sc-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 100100;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+}
+
+.amsteam-sc-modal[hidden] {
+	display: none !important;
+}
+
+.amsteam-sc-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.65);
+}
+
+.amsteam-sc-dialog {
+	position: relative;
+	z-index: 1;
+	width: 100%;
+	max-width: 620px;
+	max-height: 90vh;
+	display: flex;
+	flex-direction: column;
+	background: #ffffff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+	overflow: hidden;
+}
+
+.amsteam-sc-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 14px 20px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.amsteam-sc-header h2 {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.amsteam-sc-close {
+	width: 28px;
+	height: 28px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: #646970;
+	font-size: 22px;
+	line-height: 1;
+	cursor: pointer;
+	border-radius: 3px;
+}
+
+.amsteam-sc-close:hover {
+	background: #e5e5e5;
+	color: #1d2327;
+}
+
+.amsteam-sc-body {
+	padding: 18px 20px;
+	overflow-y: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.amsteam-sc-grid-2 {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px 16px;
+}
+
+.amsteam-sc-row {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.amsteam-sc-row label {
+	font-weight: 500;
+	color: #1d2327;
+}
+
+.amsteam-sc-preview-box {
+	padding: 12px 14px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 3px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.amsteam-sc-preview-box input[readonly] {
+	background: #ffffff;
+	color: #1d2327;
+}
+
+.amsteam-sc-footer {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 8px;
+	padding: 12px 20px;
+	background: #f6f7f7;
+	border-top: 1px solid #dcdcde;
+}
+
+@media screen and (max-width: 600px) {
+	.amsteam-sc-grid-2 {
+		grid-template-columns: 1fr;
+	}
+}

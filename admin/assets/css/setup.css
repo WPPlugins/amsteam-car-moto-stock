@@ -1,0 +1,168 @@
+.amsteam-setup-steps {
+	margin: 1em 0 2em;
+	overflow: hidden;
+}
+.amsteam-setup-steps li {
+	width: 33.3%;
+	padding: 10px 1em;
+	font-weight: bold;
+	margin: 0;
+	color: #fff;
+	background: #222222;
+	float: left;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+	clip-path: polygon(95% 0%, 100% 50%, 95% 100%, 0% 100%, 2% 50%, 0% 0%);
+}
+.amsteam-setup-steps li:first-child {
+	margin-left: 0;
+}
+.amsteam-setup-steps li.amsteam-setup-active-step {
+	background: #2271b1;
+	color: #fff;
+}
+.amsteam-shortcodes {
+	vertical-align: middle;
+}
+.amsteam-shortcodes p {
+	margin: 9px 0;
+}
+.amsteam-next-steps {
+	font-size: 1.1em;
+	list-style: disc inside;
+	margin: 1.5em 2em;
+}
+.help-page-link {
+	cursor: help;
+}
+/* Logo badge on the Welcome page (466x274 aspect ratio) */
+.about-wrap .amsteam-badge {
+	position: absolute;
+	top: 120px;
+	right: 0;
+	width: 180px;
+}
+
+.about-wrap .amsteam-badge img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+@media screen and (max-width: 782px) {
+	.about-wrap .amsteam-badge {
+		position: static;
+		margin: 15px 0;
+	}
+}
+
+/* Welcome Page Screenshots */
+.about-wrap .feature-section img {
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+	background: #fff;
+}
+
+/* Overview Live Stats Grid */
+.amsteam-overview-stats {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 16px;
+	margin: 24px 0 32px;
+}
+
+.amsteam-stat-card {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 18px 20px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #2271b1;
+	border-radius: 4px;
+	text-decoration: none;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+	transition:
+		border-color 0.15s ease,
+		box-shadow 0.15s ease,
+		transform 0.15s ease;
+}
+
+.amsteam-stat-card:hover,
+.amsteam-stat-card:focus {
+	border-color: #2271b1;
+	box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+	transform: translateY(-1px);
+}
+
+.amsteam-stat-number {
+	font-size: 28px;
+	font-weight: 700;
+	line-height: 1.2;
+	color: #1d2327;
+	margin-bottom: 4px;
+}
+
+.amsteam-stat-label {
+	font-size: 13px;
+	font-weight: 600;
+	color: #50575e;
+}
+
+.amsteam-stat-meta {
+	display: inline-block;
+	margin-top: 6px;
+	font-size: 12px;
+	font-weight: 500;
+	color: #b32d2e;
+}
+
+/* Overview Shortcodes Status Badges */
+.amsteam-page-status {
+	display: inline-block;
+	padding: 3px 9px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+	border-radius: 12px;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.amsteam-page-status-active {
+	background: #edfaef;
+	color: #007017;
+	border: 1px solid #b8e6bf;
+}
+
+.amsteam-page-status-active:hover,
+.amsteam-page-status-active:focus {
+	background: #d8f5dd;
+	color: #005a12;
+}
+
+.amsteam-page-status-missing {
+	background: #fcf9e8;
+	color: #8a6100;
+	border: 1px solid #f0df9e;
+}
+
+.amsteam-page-status-missing:hover,
+.amsteam-page-status-missing:focus {
+	background: #f8f0c6;
+	color: #6e4d00;
+}
+
+@media screen and (max-width: 960px) {
+	.amsteam-overview-stats {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.amsteam-overview-stats {
+		grid-template-columns: 1fr;
+	}
+}

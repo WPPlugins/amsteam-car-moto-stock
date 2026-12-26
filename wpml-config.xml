@@ -1,0 +1,108 @@
+<wpml-config>
+		<custom-types>
+		<custom-type translate="1">amsteam_car</custom-type>
+		<custom-type translate="1">amsteam_manager</custom-type>
+		<custom-type translate="1">amsteam_package</custom-type>
+		<custom-type translate="0">amsteam_user_pack</custom-type>
+		<custom-type translate="0">amsteam_invoice</custom-type>
+		<custom-type translate="0">amsteam_transaction</custom-type>
+	</custom-types>
+	<taxonomies>
+		<taxonomy translate="1">amsteam_car_type</taxonomy>
+		<taxonomy translate="1">amsteam_car_body</taxonomy>
+		<taxonomy translate="1">amsteam_car_make</taxonomy>
+		<taxonomy translate="1">amsteam_car_features</taxonomy>
+		<taxonomy translate="1">amsteam_car_status</taxonomy>
+		<taxonomy translate="1">amsteam_car_label</taxonomy>
+		<taxonomy translate="1">amsteam_car_country</taxonomy>
+		<taxonomy translate="1">amsteam_car_state</taxonomy>
+		<taxonomy translate="1">amsteam_car_city</taxonomy>
+		<taxonomy translate="1">amsteam_car_neighborhood</taxonomy>
+		<taxonomy translate="1">amsteam_dealer</taxonomy>
+	</taxonomies>
+	<custom-fields>
+		<custom-field action="copy">amsteam_meta_car_price</custom-field>
+		<custom-field action="copy">amsteam_meta_car_price_short</custom-field>
+		<custom-field action="copy">amsteam_meta_car_price_unit</custom-field>
+		<custom-field action="copy">amsteam_meta_car_price_prefix</custom-field>
+		<custom-field action="copy">amsteam_meta_car_price_postfix</custom-field>
+		<custom-field action="copy">amsteam_meta_car_price_on_call</custom-field>
+		<custom-field action="copy">amsteam_meta_car_year</custom-field>
+		<custom-field action="copy">amsteam_meta_car_mileage</custom-field>
+		<custom-field action="copy">amsteam_meta_car_owners</custom-field>
+		<custom-field action="copy">amsteam_meta_car_condition</custom-field>
+		<custom-field action="copy">amsteam_meta_car_transmission</custom-field>
+		<custom-field action="copy">amsteam_meta_car_drive_type</custom-field>
+		<custom-field action="copy">amsteam_meta_car_fuel</custom-field>
+		<custom-field action="copy">amsteam_meta_car_horsepower</custom-field>
+		<custom-field action="copy">amsteam_meta_car_engine_size</custom-field>
+		<custom-field action="copy">amsteam_meta_car_fuel_economy</custom-field>
+		<custom-field action="copy">amsteam_meta_car_exterior_color</custom-field>
+		<custom-field action="copy">amsteam_meta_car_interior_color</custom-field>
+		<custom-field action="copy">amsteam_meta_car_steering</custom-field>
+		<custom-field action="copy">amsteam_meta_car_doors</custom-field>
+		<custom-field action="copy">amsteam_meta_car_seats</custom-field>
+		<custom-field action="copy">amsteam_meta_car_vin</custom-field>
+		<custom-field action="copy">amsteam_meta_car_identity</custom-field>
+		<custom-field action="copy">amsteam_meta_car_featured</custom-field>
+		<custom-field action="copy">amsteam_meta_car_images</custom-field>
+		<custom-field action="copy">amsteam_meta_car_attachments</custom-field>
+		<custom-field action="copy">amsteam_meta_car_video_url</custom-field>
+		<custom-field action="copy">amsteam_meta_car_virtual_tour</custom-field>
+		<custom-field action="copy">amsteam_meta_car_location</custom-field>
+		<custom-field action="copy">amsteam_meta_car_zip</custom-field>
+		<custom-field action="translate">amsteam_meta_car_address</custom-field>
+		<custom-field action="translate">amsteam_meta_manager_position</custom-field>
+		<custom-field action="translate">amsteam_meta_manager_company</custom-field>
+		<custom-field action="translate">amsteam_meta_manager_office_address</custom-field>
+		<custom-field action="copy">amsteam_meta_manager_email</custom-field>
+		<custom-field action="copy">amsteam_meta_manager_mobile_number</custom-field>
+		<custom-field action="copy">amsteam_meta_manager_office_number</custom-field>
+		<custom-field action="copy">amsteam_meta_manager_whatsapp</custom-field>
+		<custom-field action="copy">amsteam_meta_manager_telegram</custom-field>
+		<custom-field action="copy">amsteam_meta_manager_skype</custom-field>
+		<custom-field action="copy">amsteam_meta_manager_website_url</custom-field>
+		<custom-field action="copy">amsteam_meta_package_price</custom-field>
+		<custom-field action="copy">amsteam_meta_package_number_listings</custom-field>
+		<custom-field action="copy">amsteam_meta_package_number_featured</custom-field>
+		<custom-field action="copy">amsteam_meta_package_period</custom-field>
+		<custom-field action="copy">amsteam_meta_package_time_unit</custom-field>
+		<custom-field action="copy">amsteam_meta_package_free</custom-field>
+		<custom-field action="copy">amsteam_meta_package_visible</custom-field>
+	</custom-fields>
+	<admin-texts>
+		<key name="amsteam_options">
+			<key name="empty_price_text" />
+			<key name="thousand_text" />
+			<key name="million_text" />
+			<key name="billion_text" />
+			<key name="invoice_company_name" />
+			<key name="invoice_company_address" />
+			<key name="invoice_thank_you_note" />
+			<key name="wire_transfer_instructions" />
+			<key name="email_from_name" />
+			<key name="mail_admin_new_listing_subject" />
+			<key name="mail_admin_new_listing" />
+			<key name="mail_admin_edit_listing_subject" />
+			<key name="mail_admin_edit_listing" />
+			<key name="mail_admin_new_manager_subject" />
+			<key name="mail_admin_new_manager" />
+			<key name="mail_admin_new_payment_subject" />
+			<key name="mail_admin_new_payment" />
+			<key name="mail_user_welcome_subject" />
+			<key name="mail_user_welcome" />
+			<key name="mail_user_manager_approved_subject" />
+			<key name="mail_user_manager_approved" />
+			<key name="mail_user_approved_listing_subject" />
+			<key name="mail_user_approved_listing" />
+			<key name="mail_expired_listing_subject" />
+			<key name="mail_expired_listing" />
+			<key name="mail_user_payment_completed_subject" />
+			<key name="mail_user_payment_completed" />
+			<key name="mail_matching_saved_search_subject" />
+			<key name="mail_matching_saved_search" />
+			<key name="mail_contact_seller_subject" />
+			<key name="mail_contact_seller" />
+		</key>
+	</admin-texts>
+</wpml-config>

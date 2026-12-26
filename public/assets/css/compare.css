@@ -1,0 +1,294 @@
+/* ==========================================================================
+   AMSteam Car & Moto Stock — Vehicle Comparison Bar & Table Styles
+   ========================================================================== */
+
+/* Floating Bottom Compare Bar */
+.amsteam-compare-bar {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 9990;
+	background: var(--amsteam-bg);
+	border-top: 1px solid var(--amsteam-border);
+	box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+	transform: translateY(0);
+	transition:
+		transform 0.25s ease,
+		opacity 0.25s ease,
+		visibility 0.25s ease;
+}
+
+.amsteam-compare-bar.is-empty {
+	transform: translateY(110%);
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+}
+
+.amsteam-compare-bar-inner {
+	max-width: 1280px;
+	margin: 0 auto;
+	padding: 12px 20px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.amsteam-compare-bar-items {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	overflow-x: auto;
+	flex: 1;
+	padding: 2px 0;
+}
+
+.amsteam-compare-bar-item {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-width: 200px;
+	max-width: 240px;
+	padding: 6px 28px 6px 6px;
+	background: var(--amsteam-bg-soft);
+	border: 1px solid var(--amsteam-border);
+	border-radius: 6px;
+	flex-shrink: 0;
+}
+
+.amsteam-compare-bar-thumb {
+	width: 56px;
+	height: 40px;
+	border-radius: 4px;
+	overflow: hidden;
+	flex-shrink: 0;
+}
+
+.amsteam-compare-bar-thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.amsteam-compare-bar-meta {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.amsteam-compare-bar-title {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--amsteam-text);
+	text-decoration: none;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.amsteam-compare-bar-title:hover {
+	color: var(--amsteam-primary);
+}
+
+.amsteam-compare-bar-price {
+	font-size: 12px;
+	font-weight: 600;
+	color: var(--amsteam-primary);
+}
+
+.amsteam-compare-bar-remove {
+	position: absolute;
+	top: 4px;
+	right: 4px;
+	width: 20px;
+	height: 20px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: var(--amsteam-text-muted);
+	font-size: 16px;
+	line-height: 1;
+	cursor: pointer;
+	border-radius: 50%;
+}
+
+.amsteam-compare-bar-remove:hover {
+	background: rgba(0, 0, 0, 0.08);
+	color: #d63638;
+}
+
+.amsteam-compare-bar-actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-shrink: 0;
+}
+
+.amsteam-compare-bar-counter {
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--amsteam-text-muted);
+	padding-right: 4px;
+}
+
+/* Limit Toast Notification */
+.amsteam-compare-toast {
+	position: fixed;
+	right: 20px;
+	bottom: 92px;
+	z-index: 9995;
+	padding: 12px 18px;
+	background: #1d2327;
+	color: #ffffff;
+	font-size: 14px;
+	font-weight: 500;
+	border-radius: 6px;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Comparison Page & Table */
+.amsteam-compare-toolbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin-bottom: 20px;
+	padding: 14px 18px;
+	background: var(--amsteam-bg-soft);
+	border: 1px solid var(--amsteam-border);
+	border-radius: var(--amsteam-radius);
+}
+
+.amsteam-compare-diff-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--amsteam-text);
+	cursor: pointer;
+	user-select: none;
+}
+
+.amsteam-compare-table-wrap {
+	width: 100%;
+	overflow-x: auto;
+	background: var(--amsteam-bg);
+	border: 1px solid var(--amsteam-border);
+	border-radius: var(--amsteam-radius);
+	box-shadow: var(--amsteam-shadow);
+}
+
+.amsteam-compare-table {
+	width: 100%;
+	border-collapse: collapse;
+	table-layout: fixed;
+}
+
+.amsteam-compare-table th,
+.amsteam-compare-table td {
+	padding: 14px 16px;
+	border-bottom: 1px solid var(--amsteam-border);
+	border-right: 1px solid var(--amsteam-border);
+	vertical-align: top;
+	text-align: left;
+	font-size: 14px;
+	color: var(--amsteam-text);
+	min-width: 220px;
+}
+
+.amsteam-compare-table th:last-child,
+.amsteam-compare-table td:last-child {
+	border-right: 0;
+}
+
+.amsteam-compare-table tr:last-child th,
+.amsteam-compare-table tr:last-child td {
+	border-bottom: 0;
+}
+
+.amsteam-compare-label-col {
+	position: sticky;
+	left: 0;
+	z-index: 2;
+	width: 200px;
+	min-width: 180px;
+	background: var(--amsteam-bg-soft);
+	font-weight: 600;
+	color: var(--amsteam-text-muted);
+}
+
+.amsteam-compare-table.is-diff-only tr.is-same {
+	display: none;
+}
+
+.amsteam-compare-vehicle-head {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.amsteam-compare-vehicle-thumb {
+	display: block;
+	aspect-ratio: 16 / 10;
+	border-radius: 6px;
+	overflow: hidden;
+	background: var(--amsteam-bg-soft);
+}
+
+.amsteam-compare-vehicle-thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.amsteam-compare-vehicle-title {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 700;
+}
+
+.amsteam-compare-vehicle-title a {
+	color: var(--amsteam-text);
+	text-decoration: none;
+}
+
+.amsteam-compare-vehicle-title a:hover {
+	color: var(--amsteam-primary);
+}
+
+.amsteam-compare-remove-col {
+	align-self: flex-start;
+	padding: 4px 10px;
+	font-size: 12px;
+}
+
+.amsteam-compare-features-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+	.amsteam-compare-bar-inner {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 10px;
+		padding: 10px 14px;
+	}
+
+	.amsteam-compare-bar-actions {
+		justify-content: flex-end;
+	}
+}

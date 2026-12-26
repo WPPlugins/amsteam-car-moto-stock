@@ -1,0 +1,122 @@
+/* ==========================================================================
+   AMSteam Car & Moto Stock — Save Search Modal & Alerts Styles
+   ========================================================================== */
+
+.amsteam-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 9998;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+}
+
+.amsteam-modal[hidden] {
+	display: none !important;
+}
+
+.amsteam-modal-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(15, 23, 42, 0.55);
+	backdrop-filter: blur(2px);
+}
+
+.amsteam-modal-dialog {
+	position: relative;
+	z-index: 1;
+	width: 100%;
+	max-width: 480px;
+	background: var(--amsteam-bg);
+	border: 1px solid var(--amsteam-border);
+	border-radius: var(--amsteam-radius);
+	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+	overflow: hidden;
+}
+
+.amsteam-modal-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 18px 22px;
+	background: var(--amsteam-bg-soft);
+	border-bottom: 1px solid var(--amsteam-border);
+}
+
+.amsteam-modal-title {
+	margin: 0;
+	font-size: 18px;
+	font-weight: 700;
+	color: var(--amsteam-text);
+}
+
+.amsteam-modal-close {
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: var(--amsteam-text-muted);
+	font-size: 24px;
+	line-height: 1;
+	cursor: pointer;
+	border-radius: 50%;
+	transition:
+		background-color 0.15s ease,
+		color 0.15s ease;
+}
+
+.amsteam-modal-close:hover {
+	background: rgba(0, 0, 0, 0.06);
+	color: var(--amsteam-text);
+}
+
+.amsteam-modal-body {
+	padding: 22px;
+}
+
+.amsteam-modal-desc {
+	margin: 0 0 18px;
+	font-size: 14px;
+	line-height: 1.5;
+	color: var(--amsteam-text-muted);
+}
+
+.amsteam-modal-body .amsteam-form-group {
+	margin-bottom: 16px;
+}
+
+.amsteam-modal-body .amsteam-search-label {
+	margin-bottom: 6px;
+}
+
+.amsteam-ss-all-wrap {
+	padding: 10px 12px;
+	background: var(--amsteam-bg-soft);
+	border: 1px solid var(--amsteam-border);
+	border-radius: 6px;
+}
+
+.amsteam-modal-footer {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 10px;
+	margin-top: 20px;
+	padding-top: 16px;
+	border-top: 1px solid var(--amsteam-border);
+}
+
+/* Inline validation toast near search footer when no filters are selected */
+.amsteam-save-search-inline-notice {
+	margin-top: 12px;
+	padding: 10px 14px;
+	font-size: 13px;
+	font-weight: 500;
+	background: #fcf0f1;
+	color: #b32d2e;
+	border: 1px solid #f1aeb5;
+	border-radius: 6px;
+}
